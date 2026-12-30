@@ -23,11 +23,19 @@
 
 ## Étape 4 – Git et règles du projet (faite le 2026-12-31)
 
-- Dépôt GitHub privé : https://github.com/CeD-73/GuitarsNStuff (premier commit sur `main`).
+- Dépôt GitHub : https://github.com/CeD-73/GuitarsNStuff (public depuis le 2026-12-31, pour que Netlify construise les previews sur le forfait gratuit).
 - Règles du projet : `App/CLAUDE.md` et `App/.gitignore`.
-- Site Netlify : guitarsnstuff.netlify.app, relié au dépôt (branche `main`). Vide pour l'instant.
+- Site Netlify : guitarsnstuff.netlify.app, relié au dépôt (branche `main`).
 
-## Ce qui reste
+## Étape 5 – Construire (en cours)
 
-- Étape 5 : construction, une fonctionnalité à la fois (à commencer par les fiches matériel).
-- Étape 6 : mise en ligne.
+- **Phase 1 – Fiches matériel : livrée** (pull request #1, fusionnée dans `main`, testée sur la preview).
+- Phase 2 – Photos des fiches : à planifier.
+- Phase 3 – Vue d'ensemble (recherche et filtres) : à faire.
+- Phase 4 – Entretien (cordes, dernier entretien, alerte) : à faire.
+- Phase 5 – Export PDF et sauvegarde : à faire.
+- Phase 6 – Compte privé et synchronisation (Supabase) : à faire. Les données saisies avant devront être transférées.
+
+## Étape 6 – Mettre en ligne
+
+- À faire après les phases de l'étape 5.

@@ -21,7 +21,13 @@
 - Netlify : connecté (compte lié à GitHub CeD-73).
 - Supabase : connecté, projet « GuitarsNStuff » créé (région Paris, gratuit, statut actif).
 
+## Étape 4 – Git et règles du projet (faite le 2026-12-31)
+
+- Dépôt GitHub privé : https://github.com/CeD-73/GuitarsNStuff (premier commit sur `main`).
+- Règles du projet : `App/CLAUDE.md` et `App/.gitignore`.
+- Site Netlify : guitarsnstuff.netlify.app, relié au dépôt (branche `main`). Vide pour l'instant.
+
 ## Ce qui reste
 
-- Étape 4 : dépôt GitHub, site Netlify, règles du projet (App/CLAUDE.md).
-- Étape 5 : construction. Étape 6 : mise en ligne.
+- Étape 5 : construction, une fonctionnalité à la fois (à commencer par les fiches matériel).
+- Étape 6 : mise en ligne.

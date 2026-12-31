@@ -30,7 +30,7 @@
 ## Étape 5 – Construire (en cours)
 
 - **Phase 1 – Fiches matériel : livrée** (pull request #1, fusionnée dans `main`, testée sur la preview).
-- Phase 2 – Photos des fiches : à planifier.
+- **Phase 2 – Photos des fiches : livrée** (pull request #2, fusionnée dans `main`, testée sur la preview). Photos stockées dans le navigateur, 5 maximum par fiche.
 - Phase 3 – Vue d'ensemble (recherche et filtres) : à faire.
 - Phase 4 – Entretien (cordes, dernier entretien, alerte) : à faire.
 - Phase 5 – Export PDF et sauvegarde : à faire.
